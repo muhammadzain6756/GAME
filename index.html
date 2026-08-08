@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./output.css">
+    <script src="./script.js" defer></script>
+</head>
+<body >
+    <!-- img main -->
+ <div class="w-full h-[30vh] ">
+        <div class=" h-[30vh] flex gap-4 justify-center items-center">
+            <img id="paper" class="w-[50px] h-[50px] rounded-[50%] border border-transparent hover:border-black transition-all duration-300 ease-in-out " src="./IMG/paper.png" alt="">
+            <img id="rock" class="w-[50px] h-[50px] rounded-[50%] border border-transparent hover:border-black transition-all duration-300 ease-in-out  " src="./IMG/rock.png" alt="">
+            <img id="scissors" class="w-[50px] h-[50px] rounded-[50%] border hover:border-solid border-transparent hover:border-black transition-all duration-300 ease-in-out  " src="./IMG/scissors.png" alt="">
+        </div>   
+    </div>
+
+    <!-- comp,and user -->
+
+     <div class="flex justify-center items-center gap-4 font-serif">
+            <div class="flex flex-col justify-center items-center  " >
+            <p id="user" >0</p>
+            <p>User </p>
+
+            </div>
+
+            <div class="flex flex-col justify-center items-center " >
+            <p id="pc">0</p>   
+            <p>Computer </p>
+            </div>
+
+           
+        </div>
+
+         <!-- show button -->
+
+        <div class="w-full flex justify-center mt-6">
+            <button class="w-[100px] bg-pink-900 border-none rounded-sm text-white ">PLAY MORE </button>
+        </div>
+    
+</body>
+</html>
